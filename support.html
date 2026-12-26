@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Budget Support</title>
+<style>
+  /* Layout: a single readable column, summary first, plain headed sections. */
+  :root {
+    color-scheme: light;
+    --bg: #fbfbfa;
+    --fg: #1b1f23;
+    --muted: #5b646d;
+    --rule: #dfe3e6;
+    --accent: #0b6b57;
+    --panel: #eef3f1;
+    --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-head: system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101413; --fg: #e6ebe9; --muted: #98a39f; --rule: #28302d; --accent: #4cc3a6; --panel: #17201d;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101413; --fg: #e6ebe9; --muted: #98a39f; --rule: #28302d; --accent: #4cc3a6; --panel: #17201d;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); font-family: var(--font-body);
+    font-size: 16px; line-height: 1.65;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main { max-width: 42rem; margin: 0 auto; min-width: 0; }
+  h1 { font-family: var(--font-head); font-size: 2.1rem; line-height: 1.15; margin: 0 0 6px; text-wrap: balance; }
+  h2 { font-family: var(--font-head); font-size: 1.2rem; margin: 2.2rem 0 0.4rem; text-wrap: balance; }
+  p, ul { margin: 0.5rem 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.3rem 0; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .summary { background: var(--panel); border-radius: 10px; padding: 16px 20px; margin-top: 1.6rem; }
+  .summary p { margin: 0.3rem 0; }
+  .placeholder { background: color-mix(in srgb, var(--accent) 18%, transparent); padding: 0 4px; border-radius: 3px; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4rem 0 0; }
+</style>
+</head>
+<body>
+
+<main>
+  <h1>Budget Support</h1>
+  <p class="meta">Budget for iPhone and iPad, by Aidan Cooper</p>
+
+  <div class="summary">
+    <p><strong>Contact:</strong> <a href="mailto:ajc_app_dev@proton.me">ajc_app_dev@proton.me</a></p>
+    <p>We reply by email.</p>
+  </div>
+
+  <h2>Before you email</h2>
+  <p><strong>Please do not email bank statements, screenshots, backup files or account numbers.</strong> We do not need them to help you.</p>
+  <p>Instead, tell us:</p>
+  <ul>
+    <li>Which bank the problem involves, if any.</li>
+    <li>The app version, from Settings, then About.</li>
+    <li>Your device and iOS or iPadOS version.</li>
+    <li>What you did, and what happened instead.</li>
+  </ul>
+
+  <h2>Adding entries</h2>
+  <p>Use the + button on the Budget screen. Entries can be one-off or monthly. To change an amount, tap its figure. The change applies from that month on.</p>
+
+  <h2>Statement import and unsupported banks</h2>
+  <p>Budget imports NatWest credit card and current account PDF statements. The statements are read on your device.</p>
+  <p>If your bank is not NatWest, its statements cannot be imported.</p>
+
+  <h2>Updating balances from a screenshot</h2>
+  <p>Take a screenshot of your banking app's account list. Then either share it to "Update balances", or copy it and use "Update balances from clipboard" in the app.</p>
+  <p>Text is recognised on your device. Review the balances before you apply them.</p>
+
+  <h2>Sharing is not working</h2>
+  <p>Check these first:</p>
+  <ul>
+    <li>Both people are signed in to iCloud.</li>
+    <li>The two people use different Apple IDs.</li>
+    <li>The invited person opens the invitation link on their own device.</li>
+  </ul>
+  <p>To join instead, the invited person can use Settings, then "Join with an invitation link…". Joining replaces what is on their device. The replaced data is kept aside, and you can undo this under Backup.</p>
+
+  <h2>Backup and restore</h2>
+  <ul>
+    <li>To save a backup, use Settings, then Export backup.</li>
+    <li>To restore one, use Settings, then "Import a backup…". This replaces what is on the device.</li>
+    <li>To undo a restore, use "Undo last import".</li>
+  </ul>
+  <p>Budget does not encrypt backup files. Keep them somewhere safe.</p>
+
+  <h2>Deleting data</h2>
+  <ul>
+    <li>Deleting the app removes the data on that device.</li>
+    <li>To remove the iCloud copy, open Settings, tap your name, then iCloud, then Manage storage, and select Budget.</li>
+    <li>Backup files and device backups must be deleted separately.</li>
+  </ul>
+
+  <hr>
+
+  <p class="meta"><a href="./">Privacy policy</a> · <a href="about.html">About</a></p>
+</main>
+
+</body>
+</html>

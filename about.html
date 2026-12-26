@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Budget</title>
+<style>
+  /* Layout: a single readable column, summary first, plain headed sections. */
+  :root {
+    color-scheme: light;
+    --bg: #fbfbfa;
+    --fg: #1b1f23;
+    --muted: #5b646d;
+    --rule: #dfe3e6;
+    --accent: #0b6b57;
+    --panel: #eef3f1;
+    --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-head: system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101413; --fg: #e6ebe9; --muted: #98a39f; --rule: #28302d; --accent: #4cc3a6; --panel: #17201d;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101413; --fg: #e6ebe9; --muted: #98a39f; --rule: #28302d; --accent: #4cc3a6; --panel: #17201d;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); font-family: var(--font-body);
+    font-size: 16px; line-height: 1.65;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main { max-width: 42rem; margin: 0 auto; min-width: 0; }
+  h1 { font-family: var(--font-head); font-size: 2.1rem; line-height: 1.15; margin: 0 0 6px; text-wrap: balance; }
+  h2 { font-family: var(--font-head); font-size: 1.2rem; margin: 2.2rem 0 0.4rem; text-wrap: balance; }
+  p, ul { margin: 0.5rem 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.3rem 0; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .summary { background: var(--panel); border-radius: 10px; padding: 16px 20px; margin-top: 1.6rem; }
+  .summary p { margin: 0.3rem 0; }
+  .placeholder { background: color-mix(in srgb, var(--accent) 18%, transparent); padding: 0 4px; border-radius: 3px; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4rem 0 0; }
+
+  /* Screenshots sit in a row that wraps on phones; each keeps its own aspect ratio. */
+  .shots { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin: 1.6rem 0 0; }
+  .shots img {
+    width: 200px; max-width: 100%; height: auto; display: block;
+    border: 1px solid var(--rule); border-radius: 14px;
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <h1>Budget</h1>
+  <p class="meta">A household budgeting app for iPhone and iPad. Coming soon to the App Store.</p>
+
+  <div class="shots">
+    <img src="img/budget.png" width="300" height="652" alt="The Budget screen showing money in, money out and what is left over for December 2026, with income and bills listed below.">
+    <img src="img/accounts.png" width="300" height="652" alt="The Accounts screen showing a credit card's spending for December 2026, with a month-to-month comparison chart and transactions grouped by merchant.">
+    <img src="img/savings.png" width="300" height="652" alt="The Savings screen showing the total savings, a balance history chart and a list of savings accounts.">
+  </div>
+
+  <h2>Your month at a glance</h2>
+  <p>See each month's income, bills and spending, and savings, with money in, money out and what is left over. Entries can be one-off or monthly. Tap a figure to change it from that month on.</p>
+
+  <h2>Savings</h2>
+  <p>Keep savings accounts and see their balance history.</p>
+
+  <h2>Statements and accounts</h2>
+  <p>Import NatWest credit card and current account PDF statements. The statements are read on your device.</p>
+  <ul>
+    <li>View transactions by date, merchant or category, and search them.</li>
+    <li>Compare spending with the previous month.</li>
+    <li>Add, rename, nest, restyle and delete categories.</li>
+    <li>Leave chosen categories out of the Spent figure in Settings, under "Left out of Spent".</li>
+  </ul>
+
+  <h2>Update balances from a screenshot</h2>
+  <p>Share a screenshot of a banking app's account list to "Update balances", or use "Update balances from clipboard" in the app. Review the balances before you apply them. Text is recognised on your device.</p>
+
+  <h2>Share with another person</h2>
+  <p>Share a budget with someone who has a different Apple ID, through iCloud. They open your invitation link, or use "Join with an invitation link…" in Settings. Either of you can stop or leave sharing, and each keeps a copy.</p>
+
+  <h2>Backup and restore</h2>
+  <p>Export a backup from Settings, and import one when you need it. Importing replaces what is on the device, and you can undo the last import.</p>
+
+  <h2>iPad</h2>
+  <p>In a wide landscape window, iPad shows a wider layout with "What if". It lets you try changes without saving them. Portrait uses the iPhone layout.</p>
+
+  <h2>Appearance and currency</h2>
+  <p>Choose light, dark or system appearance. All amounts are in pounds sterling.</p>
+
+  <h2>Requirements</h2>
+  <p>iPhone and iPad, with iOS or iPadOS 26 or later.</p>
+
+  <h2>Privacy</h2>
+  <p>Budget has no advertising, no analytics and no tracking, and no accounts of its own. Read the full <a href="./">privacy policy</a>.</p>
+
+  <h2>Support</h2>
+  <p>Questions and help: see the <a href="support.html">support page</a>.</p>
+
+  <p class="meta">Budget is by Aidan Cooper, an individual developer. Budget is not affiliated with or endorsed by NatWest.</p>
+
+  <hr>
+
+  <p class="meta"><a href="./">Privacy policy</a> · <a href="support.html">Support</a></p>
+</main>
+
+</body>
+</html>
